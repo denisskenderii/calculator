@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <div class="outter-grid">
+        <div class="inner-grid">
+            <input type="text" name="calculation" id="calculation" ">
+            <div id="results">0</div><br>
+            <button class="button" onclick="appendToInput('(')">(</button>
+            <button class="button" onclick="appendToInput(')')">)</button>
+            <button class="button" onclick="appendToInput('%')">%</button>
+            <button class="button" onclick="deleteLastCharacter()">⌫</button><br>                
+            <button class="button" onclick="appendToInput('7')">7</button>
+            <button class="button" onclick="appendToInput('8')">8</button>
+            <button class="button" onclick="appendToInput('9')">9</button>
+            <button class="button" onclick="appendToInput('/')">/</button><br>
+            <button class="button" onclick="appendToInput('4')">4</button>
+            <button class="button" onclick="appendToInput('5')">5</button>
+            <button class="button" onclick="appendToInput('6')">6</button>
+            <button class="button" onclick="appendToInput('*')">X</button><br>
+            <button class="button" onclick="appendToInput('1')">1</button>
+            <button class="button" onclick="appendToInput('2')">2</button>
+            <button class="button" onclick="appendToInput('3')">3</button>
+            <button class="button" onclick="appendToInput('-')">-</button><br>
+            <button class="button" onclick="appendToInput('0')">0</button>
+            <button class="button" onclick="appendToInput('.')">.</button>
+            <button class="button" id="result" onclick="calculateResult()">=</button>
+            <button class="button" onclick="appendToInput('+')">+</button><br>
+        </div>
+    </div>  
+</body>
+<script src="index.js"></script>
+</html>
