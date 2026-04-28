@@ -16,22 +16,17 @@ function calculateResult() {
 }
 const inputField = document.getElementById("calculation");
 
-inputField.addEventListener("keydown", function(event) {
-    // List of allowed keys
+inputField.addEventListener("keydown", function(event) { 
     const allowedKeys = [
         '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 
         '+', '-', '*', '/', '.', '(', ')', '%',
         'Backspace', 'Enter', 'ArrowLeft', 'ArrowRight', 'Delete', 'Tab'
     ];
-
-    // If the key pressed is NOT in our allowed list, stop it!
     if (!allowedKeys.includes(event.key)) {
         event.preventDefault();
     }
-
-    // Special case: If they press "Enter", run your calculation!
     if (event.key === "Enter") {
-        event.preventDefault(); // Stop form refresh
+        event.preventDefault(); 
         calculateResult();
     }
 });
